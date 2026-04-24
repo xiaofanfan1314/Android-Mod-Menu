@@ -2,9 +2,9 @@
 
 buildscript {
     repositories {
+        maven { url 'https://mirrors.cloud.tencent.com/nexus/repository/maven-public/' }
+        mavenCentral()
         google()
-        jcenter()
-        
     }
     dependencies {
         classpath 'com.android.tools.build:gradle:7.1.0'
@@ -16,9 +16,9 @@ buildscript {
 
 allprojects {
     repositories {
+        maven { url 'https://mirrors.cloud.tencent.com/nexus/repository/maven-public/' }
+        mavenCentral()
         google()
-        jcenter()
-        
     }
 }
 
