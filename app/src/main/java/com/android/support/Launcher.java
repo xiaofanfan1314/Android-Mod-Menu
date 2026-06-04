@@ -24,7 +24,7 @@ public class Launcher extends Service {
         final Handler handler = new Handler();
         handler.post(new Runnable() {
             public void run() {
-               Thread();
+               checkGameState();
                 handler.postDelayed(this, 1000);
             }
         });
@@ -42,7 +42,7 @@ public class Launcher extends Service {
         return runningAppProcessInfo.importance != 100;
     }
 
-    private void Thread() {
+    private void checkGameState() {
         if (isNotInGame()) {
             menu.setVisibility(View.INVISIBLE);
         } else {

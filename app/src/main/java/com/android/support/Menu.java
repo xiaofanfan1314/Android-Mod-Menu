@@ -62,8 +62,6 @@ import static android.view.ViewGroup.LayoutParams.MATCH_PARENT;
 import static android.widget.RelativeLayout.ALIGN_PARENT_LEFT;
 import static android.widget.RelativeLayout.ALIGN_PARENT_RIGHT;
 
-import org.xml.sax.ErrorHandler;
-
 public class Menu {
     //********** Here you can easly change the menu appearance **********//
 
